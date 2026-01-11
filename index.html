@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kabupaten Rokan Hulu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+        header {
+            background-image: url("background.webp");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            background: rgba(0,0,0,0.5);
+            display: inline-block;
+            padding: 10px 20px;
+        }
+        nav {
+            background-color: #0a7c4a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        footer {
+            background-color: #0a7c4a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kabupaten Rokan Hulu</h1>
+    <p>Negeri Seribu Suluk - Provinsi Riau</p>
+</header>
+
+<nav>
+    <a href="#profil">Profil</a>
+    <a href="#wisata">Wisata</a>
+    <a href="#budaya">Budaya</a>
+    <a href="#galeri">Galeri</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="profil">
+        <h2>Profil Daerah</h2>
+        <p>
+            Kabupaten Rokan Hulu terletak di Provinsi Riau dengan ibu kota Pasir Pengaraian.
+            Daerah ini dikenal sebagai pusat pendidikan agama Islam dan budaya Melayu.
+        </p>
+        <img src="peta.jpeg" alt="Peta Rokan Hulu">
+    </div>
+
+    <div class="card" id="wisata">
+        <h2>Wisata Unggulan</h2>
+        <ul>
+            <li>Air Panas Pawan</li>
+            <li>Danau Cipogas</li>
+            <li>Bukit Suligi</li>
+            <li>Islamic Center Rokan Hulu</li>
+        </ul>
+        <img src="masjid.jpeg" alt="Air Panas Pawan">
+    </div>
+
+    <div class="card" id="budaya">
+        <h2>Budaya dan Adat</h2>
+        <p>
+            Budaya Melayu sangat kental di Rokan Hulu. Nilai adat dan agama Islam
+            menjadi pedoman dalam kehidupan masyarakat sehari-hari.
+        </p>
+        <img src="melayu.jpeg" alt="Budaya Melayu">
+    </div>
+
+    <div class="card" id="galeri">
+        <h2>Galeri Foto</h2>
+        <div class="gallery">
+            <img src="makanan1.jpeg">
+            <img src="makanan2.jpeg">
+            <img src="makanan3.jpeg">
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Website Kabupaten Rokan Hulu | Tugas Sekolah</p>
+</footer>
+
+</body>
+</html>
